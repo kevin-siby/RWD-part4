@@ -1,1 +1,34 @@
-# RWD-part4
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="description" content="agency" />
+    <meta charset="utf-8" />
+    <title> Travel Ageny Page</title>
+  </head>
+  <body>
+     <h1>Discover Italy</h1>
+     <p>Art, folklore, food, nature, and more. Choose among our wide selection of guided tours and excursions, and live an unforgettable experience exploring Italy.</p>
+     <h2>Packages</h2>
+     <p>We offer an extensive range of holiday solutions to accommodate the needs of all our clients. From daily excursions in the m</p>
+     <ul>
+       <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+       <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+    </ul>
+    <h2>Top Itineraries</h2>
+     <figure>
+        <a href="https://www.freecodecamp.org/learn" target="_blank">
+        <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="desc"> </a>
+        </figcaption>Rome and Center Italy</figcaption>
+        </figure>
+        <figure>
+          <a href="https://www.freecodecamp.org/learn" target="_blank">
+          <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="desc"></a>
+          <figcaption>Nature and National Parks</figcaption>
+          </figure>
+          <figure>
+            <a href="https://www.freecodecamp.org/learn" target="_blank">
+            <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="desc"></a>
+            <figcaption>South Italy and Islands</figcaption>
+            </figure>
+  </body>
+</html>
